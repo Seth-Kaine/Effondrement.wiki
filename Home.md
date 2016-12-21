@@ -6,8 +6,6 @@ Here some indication about the licencing page :
 >The BY-ND and BY-NC-ND licenses do not permit distribution of adaptations (also known as remixes or derivative works), and prohibits the creation of adaptations under the pre-4.0 versions of those licenses. Since you may not share remixes of these materials at all, there is no compatibility with other licenses. (Note that the ND licenses do allow you to reproduce the material in unmodified form together with other material in a collection, as indicated in the next FAQ.)
 
 
-https://github.com/Seth-Kaine/Effondrement/wiki/_new
-
 https://creativecommons.org/licenses/by-nc-nd/4.0/#
 by-nc-nd
 
